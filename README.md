@@ -13,16 +13,16 @@
 
 I'm am an undergraduate engineering student with a strong interest in **Artifitial Inteligence** and **Machine Learning**. I enjoy translating theory into working code, and I'm currently focused on strengthening my algorithmic and problem-solving skills through hands-on projects and consistent practice.
 
-- 🎓 Currently pursuing: B.tech CSE , Manipal University Jaipur , 2nd Year
-- 🌱 Currently learning: Machine Learning , Python , C , Java , Assembly , C#
-- 📫 Reach me: [Gmail] amishimmathur@gmail.com
+- Currently pursuing: B.tech CSE , Manipal University Jaipur , 2nd Year
+- Currently learning: Machine Learning , Deep Learning , CNN , CV , NLP , Python , C , Java , Assembly , Embedded C , SQL
+- Reach me: [Gmail] amishimmathur@gmail.com
 ---
 
 ### 🛠️ Skills
 
-**Languages:** Python , C , HTML , CSS , JAVA , C# <br>
-**ML & Data:** scikit-learn, pandas, NumPy, Matplotlib, Seaborn, TensorFlow , PyTorch , Pygame , skl2onnx , Joblib <br>
-**Tools & Platforms:** Git & GitHub, Jupyter Notebook, VS Code, Google Colab, Excel, Power BI , Unity , intelliJ IDEA 2026.1.1 , Adobe Illustrator<br>
+**Languages:** Python , C , HTML , CSS , JAVA , Embedded C , SQL <br>
+**ML & Data:** scikit-learn, pandas, NumPy, Matplotlib, Seaborn, TensorFlow , PyTorch , Pygame , skl2onnx , Joblib , TF-IDF , OpenCV<br>
+**Tools & Platforms:** Git & GitHub, Jupyter Notebook, VS Code, Google Colab, Excel, Power BI , Unity , intelliJ IDEA 2026.1.1 , Adobe Illustrator <br>
 
 ---
 
@@ -57,17 +57,20 @@ I'm am an undergraduate engineering student with a strong interest in **Artifiti
 
 ### 📜 Certifications
 
-- Machine Learning A-Z — Udemy, 2025 
-- C for Everyone — Coursera (University of California) , 2025
-- Amicable Personality– Higher secondary
-- Startup-(A)-Thone- E-Cell Manipal
-- Girls Technovation– Adobe
+- ST Microelectronics Internship Certificate
+- Code-E-Manipal Appreciation certificate
+- Machine Learning A-Z: AI, Python & R – Udemy
+- C for Everyone - Coursera
+- Startup-(A)-Thone - E-Cell Manipal 
+- AI subject top scorer – Higher secondary
+- Girls Technovation – Adobe
+
 
 ---
 
 ### 🎯 Interests
 
-Machine Learning · Data Analysis · Computer Vision · Drawing · Photography · Basketball 
+Machine Learning · Deep Learning · Data Analysis · Computer Vision · Drawing · Photography · Basketball 
 
 ---
 
