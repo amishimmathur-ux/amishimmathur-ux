@@ -21,7 +21,7 @@ I'm am an undergraduate engineering student with a strong interest in **Artifiti
 ### 🛠️ Skills
 
 **Languages:** Python , C , HTML , CSS , JAVA , Embedded C , SQL <br>
-**ML & Data:** scikit-learn, pandas, NumPy, Matplotlib, Seaborn, TensorFlow , PyTorch , Pygame , skl2onnx , Joblib , TF-IDF , OpenCV<br>
+**Technical Skills:** scikit-learn, pandas, NumPy, Matplotlib, Seaborn, TensorFlow , PyTorch , Pygame , skl2onnx , Joblib , TF-IDF , OpenCV , STM32, STM32CubeIDE <br>
 **Tools & Platforms:** Git & GitHub, Jupyter Notebook, VS Code, Google Colab, Excel, Power BI , Unity , intelliJ IDEA 2026.1.1 , Adobe Illustrator <br>
 
 ---
