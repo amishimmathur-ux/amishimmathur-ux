@@ -13,9 +13,9 @@
 
 I'm am an undergraduate engineering student with a strong interest in **Artifitial Inteligence** and **Machine Learning**. I enjoy translating theory into working code, and I'm currently focused on strengthening my algorithmic and problem-solving skills through hands-on projects and consistent practice.
 
-𖦹 Currently pursuing: B.tech CSE , Manipal University Jaipur , 2nd Year
-𖦹 Currently learning: Machine Learning , Deep Learning , CNN , CV , NLP , Python , C , Java , Assembly , Embedded C , SQL
-𖦹 Reach me: [Gmail] amishimmathur@gmail.com
+- Currently pursuing: B.tech CSE , Manipal University Jaipur , 2nd Year
+- Currently learning: Machine Learning , Deep Learning , CNN , CV , NLP , Python , C , Java , Assembly , Embedded C , SQL
+- Reach me: [Gmail] amishimmathur@gmail.com
 ---
 
 ### ⋆˚꩜｡ Skills
