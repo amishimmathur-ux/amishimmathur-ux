@@ -39,31 +39,31 @@ I'm am an undergraduate engineering student with a strong interest in **Artifiti
 
 **Summer Intern** — STMicroelectronics<br>
 *May,2026 – July,2026*
-── .✦  Developed an AI classification feature on text-to-speech corpus for a live project “STRobotics App”
-── .✦ Build an AI based 3D game with Unity able to detect hand drawn numbers and integrated it with b-u585i-iot02a board for movement.
+- Developed an AI classification feature on text-to-speech corpus for a live project “STRobotics App”
+- Build an AI based 3D game with Unity able to detect hand drawn numbers and integrated it with b-u585i-iot02a board for movement.
 
 **Media & Coverage Junior Working Team** — Randomize , Manipal University Jaipur<br>
 *November,2025 - April,2026*
-── .✦  Supported media coordination and coverage of technical events.
-── .✦ Collaborated with teams on outreach and promotion of tech initiatives.
+- Supported media coordination and coverage of technical events.
+- Collaborated with teams on outreach and promotion of tech initiatives.
 
 **Team Lead** — Girls Technovation , Adobe<br>
 *2024*
-── .✦ Led a student team, overseeing ideation and solution development
-── .✦ Coordinated team efforts and delivered a structured project pitch in a global competitive setting.
+- Led a student team, overseeing ideation and solution development
+- Coordinated team efforts and delivered a structured project pitch in a global competitive setting.
 
 
 ---
 
 ### ⋆˚꩜｡ Certifications
 
-── .✦ ST Microelectronics Internship Certificate
-── .✦ Code-E-Manipal Appreciation certificate
-── .✦ Machine Learning A-Z: AI, Python & R – Udemy
-── .✦ C for Everyone - Coursera
-── .✦ Startup-(A)-Thone - E-Cell Manipal 
-── .✦ AI subject top scorer – Higher secondary
-── .✦ Girls Technovation – Adobe
+- ST Microelectronics Internship Certificate
+- Code-E-Manipal Appreciation certificate
+- Machine Learning A-Z: AI, Python & R – Udemy
+- C for Everyone - Coursera
+- Startup-(A)-Thone - E-Cell Manipal 
+- AI subject top scorer – Higher secondary
+- Girls Technovation – Adobe
 
 
 ---
